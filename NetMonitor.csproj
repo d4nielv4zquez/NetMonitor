@@ -1,0 +1,250 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{AB7C6DD5-508C-4796-A046-5AF4B8C7B818}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>WinExe</OutputType>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>NetMonitor</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Drawing">
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+    </Reference>
+    <Reference Include="System">
+    </Reference>
+    <Reference Include="System.Xml">
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Design">
+    </Reference>
+    <Reference Include="System.Core">
+    </Reference>
+    <Reference Include="System.Web.Extensions">
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="app.ico" LogicalName="NetMonitor.app.ico" />
+    <EmbeddedResource Include="mark.png" LogicalName="NetMonitor.mark.png" />
+    <EmbeddedResource Include="Logos/csharp.png" LogicalName="NetMonitor.logo.csharp.png" />
+    <EmbeddedResource Include="Logos/dotnet.png" LogicalName="NetMonitor.logo.dotnet.png" />
+    <EmbeddedResource Include="Logos/winforms.png" LogicalName="NetMonitor.logo.winforms.png" />
+    <EmbeddedResource Include="Logos/visualstudio.png" LogicalName="NetMonitor.logo.visualstudio.png" />
+    <EmbeddedResource Include="Logos/github.png" LogicalName="NetMonitor.logo.github.png" />
+    <EmbeddedResource Include="Logos/avatar.png" LogicalName="NetMonitor.logo.avatar.png" />
+    <EmbeddedResource Include="Logos/whatsapp_qr.png" LogicalName="NetMonitor.logo.whatsapp_qr.png" />
+    <Compile Include="NetMonitor\App\GlassWindow.cs" />
+    <Compile Include="NetMonitor\App\Frost.cs" />
+    <Compile Include="NetMonitor\Net\InternetMonitor.cs" />
+    <Compile Include="NetMonitor\Net\PublicInfo.cs" />
+    <Compile Include="NetMonitor\frmMain.Drag.cs" />
+    <Compile Include="NetMonitor\Net\CredentialVault.cs" />
+    <Compile Include="NetMonitor\Net\DeviceTracker.cs" />
+    <Compile Include="NetMonitor\frmMain.View.cs" />
+    <Compile Include="NetMonitor\App\AppSettings.cs" />
+    <Compile Include="NetMonitor\App\About.cs" />
+    <Compile Include="NetMonitor\App\frmConfig.cs" />
+    <Compile Include="NetMonitor\Modern\Ui.cs" />
+    <Compile Include="NetMonitor\Net\EtecsaPortal.cs" />
+    
+    <Compile Include="NetMonitor\Net\NetworkWatcher.cs" />
+    <Compile Include="NetMonitor\Modern\Theme.cs" />
+    <Compile Include="NetMonitor\Modern\DeviceKind.cs" />
+    <Compile Include="DwmApi.cs" />
+    <Compile Include="FlatComboBox.cs" />
+    <Compile Include="IMetroControl.cs" />
+    <Compile Include="ListViewColumnSorter.cs" />
+    <Compile Include="Media.cs" />
+    <Compile Include="MetroPaintEventArgs.cs" />
+    <Compile Include="MetroPanel.cs" />
+    <Compile Include="MetroScrollBar.cs" />
+    <Compile Include="MetroScrollOrientation.cs" />
+    <Compile Include="NetUtils/AsyncHostNameResolver.cs" />
+    <Compile Include="NetUtils/HostPinger.cs" />
+    <Compile Include="NetUtils/IPingLogger.cs" />
+    <Compile Include="NetUtils/IPScanHostState.cs" />
+    <Compile Include="NetUtils/IPScanner.cs" />
+    <Compile Include="NetUtils/IPScanRange.cs" />
+    <Compile Include="NetUtils/OnHostNameChangedDelegate.cs" />
+    <Compile Include="NetUtils/OnHostPingerCommandDelegate.cs" />
+    <Compile Include="NetUtils/OnHostStatusChangeDelegate.cs" />
+    <Compile Include="NetUtils/OnPingDelegate.cs" />
+    <Compile Include="NetUtils/PingResultsBuffer.cs" />
+    <Compile Include="PositionChangedEventArgs.cs" />
+    <Compile Include="PositionEventHandler.cs" />
+    <Compile Include="Properties/AssemblyInfo.cs" />
+    <Compile Include="NetMonitor.Common/CustomShell32.cs" />
+    <Compile Include="NetMonitor.Common/CustomUser32.cs" />
+    <Compile Include="NetMonitor.Common/IconHelper.cs" />
+    <Compile Include="NetMonitor.Common/ImageClassification.cs" />
+    <Compile Include="NetMonitor.Common/ImageFilter.cs" />
+    <Compile Include="NetMonitor.Common/ImageHelper.cs" />
+    <Compile Include="NetMonitor.Common/ImageManager.cs" />
+    <Compile Include="NetMonitor.Common/PolarPoint.cs" />
+    <Compile Include="NetMonitor.Controls/NmButton.cs" />
+    <Compile Include="NetMonitor.Controls/NmCheck.cs" />
+    <Compile Include="NetMonitor.Controls/NmProgressBar.cs" />
+    <Compile Include="NetMonitor.Controls/NmShadowBox.cs" />
+    <Compile Include="NetMonitor.Controls/NmTextBox.cs" />
+    <Compile Include="NetMonitor.DragHelper/DragableControl.cs" />
+    <Compile Include="NetMonitor.DragHelper/DragHelper.cs" />
+    <Compile Include="NetMonitor.Helpers/MathHelper.cs" />
+    <Compile Include="NetMonitor.Properties/Resources.cs" />
+    <Compile Include="NetMonitor.Properties/Settings.cs" />
+    <Compile Include="NetMonitor/BlurExtentions.cs" />
+    <Compile Include="NetMonitor/ConnectionStatus.cs" />
+    <Compile Include="NetMonitor/ControlMover.cs" />
+    <Compile Include="NetMonitor/ControlSorter.cs" />
+    <Compile Include="NetMonitor/Device.cs" />
+    <Compile Include="NetMonitor/DeviceBox.cs" />
+    <Compile Include="NetMonitor/DEVICECAPS.cs" />
+    <Compile Include="NetMonitor/DeviceManager.cs" />
+    <Compile Include="NetMonitor/DisplayHelper.cs" />
+    <Compile Include="NetMonitor/frmAddProfile.cs" />
+    <Compile Include="NetMonitor/frmAlert.cs" />
+    <Compile Include="NetMonitor/frmConsole.cs" />
+    <Compile Include="NetMonitor/frmCropEditor.cs" />
+    <Compile Include="NetMonitor/frmDeviceInfo.cs" />
+    <Compile Include="NetMonitor/frmMain.cs" />
+    <Compile Include="NetMonitor/frmManager.cs" />
+    <Compile Include="NetMonitor/frmMessage.cs" />
+    <Compile Include="NetMonitor/frmPortScan.cs" />
+    <Compile Include="NetMonitor/frmProfile.cs" />
+    <Compile Include="NetMonitor/frmSendMessage.cs" />
+    <Compile Include="NetMonitor/Gdi32.cs" />
+    <Compile Include="NetMonitor/Host.cs" />
+    <Compile Include="NetMonitor/ImageCropControl.cs" />
+    <Compile Include="NetMonitor/ImageType.cs" />
+    <Compile Include="NetMonitor/MessageProcessor.cs" />
+    <Compile Include="NetMonitor/modCommon.cs" />
+    <Compile Include="NetMonitor/PortScanner.cs" />
+    <Compile Include="NetMonitor/Program.cs" />
+    <Compile Include="NetMonitor/RegistrySettings.cs" />
+    <Compile Include="NetMonitor/ThreadManager.cs" />
+    <Compile Include="NetMonitor/User32.cs" />
+    <Compile Include="NetMonitor/WinMod.cs" />
+    <Compile Include="NmContextMenuStrip.cs" />
+    <Compile Include="WebSocketSharp.Net.WebSockets/HttpListenerWebSocketContext.cs" />
+    <Compile Include="WebSocketSharp.Net.WebSockets/TcpListenerWebSocketContext.cs" />
+    <Compile Include="WebSocketSharp.Net.WebSockets/WebSocketContext.cs" />
+    <Compile Include="WebSocketSharp.Net/AuthenticationBase.cs" />
+    <Compile Include="WebSocketSharp.Net/AuthenticationChallenge.cs" />
+    <Compile Include="WebSocketSharp.Net/AuthenticationResponse.cs" />
+    <Compile Include="WebSocketSharp.Net/AuthenticationSchemes.cs" />
+    <Compile Include="WebSocketSharp.Net/Chunk.cs" />
+    <Compile Include="WebSocketSharp.Net/ChunkedRequestStream.cs" />
+    <Compile Include="WebSocketSharp.Net/ChunkStream.cs" />
+    <Compile Include="WebSocketSharp.Net/ClientSslConfiguration.cs" />
+    <Compile Include="WebSocketSharp.Net/Cookie.cs" />
+    <Compile Include="WebSocketSharp.Net/CookieCollection.cs" />
+    <Compile Include="WebSocketSharp.Net/CookieException.cs" />
+    <Compile Include="WebSocketSharp.Net/EndPointListener.cs" />
+    <Compile Include="WebSocketSharp.Net/EndPointManager.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpBasicIdentity.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpConnection.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpDigestIdentity.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpHeaderInfo.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpHeaderType.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpListener.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpListenerAsyncResult.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpListenerContext.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpListenerException.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpListenerPrefix.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpListenerPrefixCollection.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpListenerRequest.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpListenerResponse.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpRequestHeader.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpResponseHeader.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpStatusCode.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpStreamAsyncResult.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpUtility.cs" />
+    <Compile Include="WebSocketSharp.Net/HttpVersion.cs" />
+    <Compile Include="WebSocketSharp.Net/InputChunkState.cs" />
+    <Compile Include="WebSocketSharp.Net/InputState.cs" />
+    <Compile Include="WebSocketSharp.Net/LineState.cs" />
+    <Compile Include="WebSocketSharp.Net/NetworkCredential.cs" />
+    <Compile Include="WebSocketSharp.Net/QueryStringCollection.cs" />
+    <Compile Include="WebSocketSharp.Net/ReadBufferState.cs" />
+    <Compile Include="WebSocketSharp.Net/RequestStream.cs" />
+    <Compile Include="WebSocketSharp.Net/ResponseStream.cs" />
+    <Compile Include="WebSocketSharp.Net/ServerSslConfiguration.cs" />
+    <Compile Include="WebSocketSharp.Net/WebHeaderCollection.cs" />
+    <Compile Include="WebSocketSharp.Server/Helper.cs" />
+    <Compile Include="WebSocketSharp.Server/HttpRequestEventArgs.cs" />
+    <Compile Include="WebSocketSharp.Server/HttpServer.cs" />
+    <Compile Include="WebSocketSharp.Server/IWebSocketSession.cs" />
+    <Compile Include="WebSocketSharp.Server/ServerState.cs" />
+    <Compile Include="WebSocketSharp.Server/WebSocketBehavior.cs" />
+    <Compile Include="WebSocketSharp.Server/WebSocketServer.cs" />
+    <Compile Include="WebSocketSharp.Server/WebSocketServiceHost.cs" />
+    <Compile Include="WebSocketSharp.Server/WebSocketServiceManager.cs" />
+    <Compile Include="WebSocketSharp.Server/WebSocketSessionManager.cs" />
+    <Compile Include="WebSocketSharp/ByteOrder.cs" />
+    <Compile Include="WebSocketSharp/CloseEventArgs.cs" />
+    <Compile Include="WebSocketSharp/CloseStatusCode.cs" />
+    <Compile Include="WebSocketSharp/CompressionMethod.cs" />
+    <Compile Include="WebSocketSharp/ErrorEventArgs.cs" />
+    <Compile Include="WebSocketSharp/Ext.cs" />
+    <Compile Include="WebSocketSharp/Fin.cs" />
+    <Compile Include="WebSocketSharp/HttpBase.cs" />
+    <Compile Include="WebSocketSharp/HttpRequest.cs" />
+    <Compile Include="WebSocketSharp/HttpResponse.cs" />
+    <Compile Include="WebSocketSharp/LogData.cs" />
+    <Compile Include="WebSocketSharp/Logger.cs" />
+    <Compile Include="WebSocketSharp/LogLevel.cs" />
+    <Compile Include="WebSocketSharp/Mask.cs" />
+    <Compile Include="WebSocketSharp/MessageEventArgs.cs" />
+    <Compile Include="WebSocketSharp/Opcode.cs" />
+    <Compile Include="WebSocketSharp/PayloadData.cs" />
+    <Compile Include="WebSocketSharp/Rsv.cs" />
+    <Compile Include="WebSocketSharp/WebSocket.cs" />
+    <Compile Include="WebSocketSharp/WebSocketException.cs" />
+    <Compile Include="WebSocketSharp/WebSocketFrame.cs" />
+    <Compile Include="WebSocketSharp/WebSocketState.cs" />
+    <Compile Include="WinApi.cs" />
+    <Compile Include="WindowsFormsApp/DeviceHistory.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="NetMonitor.frmAddProfile.resx" LogicalName="NetMonitor.frmAddProfile.resources" />
+    <EmbeddedResource Include="NetMonitor.frmAlert.resx" LogicalName="NetMonitor.frmAlert.resources" />
+    <EmbeddedResource Include="NetMonitor.frmConsole.resx" LogicalName="NetMonitor.frmConsole.resources" />
+    <EmbeddedResource Include="NetMonitor.frmCropEditor.resx" LogicalName="NetMonitor.frmCropEditor.resources" />
+    <EmbeddedResource Include="NetMonitor.frmDeviceInfo.resx" LogicalName="NetMonitor.frmDeviceInfo.resources" />
+    <EmbeddedResource Include="NetMonitor.frmMain.resx" LogicalName="NetMonitor.frmMain.resources" />
+    <EmbeddedResource Include="NetMonitor.frmManager.resx" LogicalName="NetMonitor.frmManager.resources" />
+    <EmbeddedResource Include="NetMonitor.frmMessage.resx" LogicalName="NetMonitor.frmMessage.resources" />
+    <EmbeddedResource Include="NetMonitor.frmPortScan.resx" LogicalName="NetMonitor.frmPortScan.resources" />
+    <EmbeddedResource Include="NetMonitor.frmProfile.resx" LogicalName="NetMonitor.frmProfile.resources" />
+    <EmbeddedResource Include="NetMonitor.frmSendMessage.resx" LogicalName="NetMonitor.frmSendMessage.resources" />
+    <EmbeddedResource Include="NetMonitor.Properties.Resources.resx" LogicalName="NetMonitor.Properties.Resources.resources" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
