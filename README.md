@@ -1,25 +1,59 @@
-# NetMonitor 
+NetMonitor
 
-NetMonitor es una aplicación de escritorio para Windows diseñada para supervisar y monitorear dispositivos conectados a redes locales (LAN). Permite identificar equipos activos, consultar información de conexión y visualizar el estado de los dispositivos de la red desde una interfaz sencilla, moderna y funcional.
+Estado: En desarrollo.
 
-<img width="292" height="400" alt="1_ip_publica_bandera_y_velocidades" src="https://github.com/user-attachments/assets/4d80a790-1696-4de3-bd9f-167f801d7b58" /> 
-<img width="593" height="448" alt="3_cuadros_cuadro_ampliado_y_arrastre" src="https://github.com/user-attachments/assets/7100950a-20a7-40d5-a58c-648617e48782" />
+Plataforma objetivo: Microsoft Windows.
 
-<img width="350" height="290" alt="4_configuracion_apariencia" src="https://github.com/user-attachments/assets/27827c90-9d45-4ee9-9514-2f691c4146d8" /><img width="350" height="290" alt="5_configuracion_general" src="https://github.com/user-attachments/assets/0d6feea7-0e68-4e35-9ed0-cb9e5dafc4e1" />
+Categoría: Network Monitoring / LAN Management.
 
-El proyecto aunque esta orientado para el usuario cubano, también busca facilitar la administración y el diagnóstico de redes locales, ofreciendo una herramienta ligera, práctica y accesible para administradores de redes y usuarios técnicos.
+Licencia: Por definir.
+
+Sistema inteligente de monitorización y detección de dispositivos en redes locales (LAN)
+
+NetMonitor es una aplicación de escritorio para Windows diseñada para supervisar redes locales (LAN), identificar dispositivos conectados y detectar cambios en la disponibilidad de los equipos dentro de la infraestructura de red.
+
+Su objetivo principal es proporcionar una herramienta ligera, eficiente y de fácil utilización para administrar redes, permitiendo conocer el estado de los dispositivos conectados y recibir notificaciones cuando un equipo aparece o desaparece de la red.
+
+El sistema está concebido para facilitar la supervisión continua de infraestructuras de red, reducir la necesidad de comprobaciones manuales y mejorar la visibilidad sobre los dispositivos que forman parte de una red local.
 
 Características principales
 
-- Detección y supervisión de dispositivos en redes LAN.
-- Identificación de equipos conectados.
-- Visualización del estado de conexión.
-- Interfaz gráfica intuitiva.
-- Orientado a Windows.
+Detección de dispositivos: identificación de equipos presentes en la red local.
 
-Plataforma
+Monitorización continua: supervisión periódica de la disponibilidad de los dispositivos.
 
-- Windows
-- Aplicación de escritorio
+Detección de cambios: identificación de nuevas conexiones y desconexiones.
 
-NetMonitor – Control y visibilidad de tu red local.
+Notificaciones automáticas: alertas ante la aparición o desaparición de dispositivos.
+
+Identificación de equipos: recopilación de información de red disponible, como direcciones IP y MAC.
+
+Interfaz de escritorio: entorno gráfico orientado a facilitar la administración y supervisión.
+
+Optimización de recursos: enfoque ligero para mantener una ejecución eficiente en equipos Windows.
+
+Arquitectura y enfoque tecnológico
+
+NetMonitor se plantea como una herramienta de monitorización independiente, centrada en la detección de eventos y el seguimiento de dispositivos dentro de redes IP.
+
+Su diseño prioriza:
+
+Bajo consumo de recursos.
+
+Funcionamiento estable y continuo.
+
+Detección eficiente de cambios en la red.
+
+Facilidad de configuración y utilización.
+
+Posibilidad de ampliar sus capacidades en futuras versiones.
+
+Objetivo del proyecto
+
+El proyecto busca desarrollar una solución accesible para la supervisión de redes locales, especialmente útil en entornos domésticos, pequeñas empresas, oficinas y departamentos de informática.
+
+NetMonitor forma parte de una línea de desarrollo orientada a herramientas de administración y supervisión de infraestructuras de red, con una visión de evolución hacia soluciones más completas y especializadas.
+
+
+
+
