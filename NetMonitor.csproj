@@ -65,6 +65,10 @@
     <Compile Include="NetMonitor\App\Frost.cs" />
     <Compile Include="NetMonitor\Net\InternetMonitor.cs" />
     <Compile Include="NetMonitor\Net\PublicInfo.cs" />
+    <Compile Include="NetMonitor\Net\MikroTikApi.cs" />
+    <Compile Include="NetMonitor\Net\MikroTikMonitor.cs" />
+    <Compile Include="NetMonitor\App\Changelog.cs" />
+    <Compile Include="NetMonitor\App\Updater.cs" />
     <Compile Include="NetMonitor\frmMain.Drag.cs" />
     <Compile Include="NetMonitor\Net\CredentialVault.cs" />
     <Compile Include="NetMonitor\Net\DeviceTracker.cs" />

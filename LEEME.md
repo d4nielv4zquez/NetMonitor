@@ -1,3 +1,27 @@
+# NetMonitor 6.7
+
+- Actualización desde la aplicación (menú, Acerca de y Configuración). Descarga el instalador de la última
+  publicación de github.com/d4nielv4zquez/NetMonitor y verifica su SHA-256 antes de abrirlo.
+  Para publicar: etiqueta «vX.Y» y adjuntar el instalador (.exe con «instal» en el nombre).
+- MikroTik: corregido «unknown parameter numbers»; selección de interfaz, redes, etiqueta ETECSA y Rx/Tx.
+
+# NetMonitor 6.6
+
+- Novedades de la versión al abrir por primera vez tras instalar, y en Acerca de.
+- La cuenta del portal se puede guardar sin PIN (cifrada por Windows para su usuario).
+- Experimental: enlace wlan de un router MikroTik en la barra de Internet (Configuración > General).
+
+# NetMonitor 6.5
+
+## Rendimiento
+- Se eliminó un repintado doble durante las animaciones; las respuestas de ping se agrupan antes de repintar.
+- Fondos de tarjetas y bandera en caché; animaciones a 30 fps medidas por tiempo.
+- Transiciones más limpias (sin barrido de luz ni parpadeos; ámbar solo tras dos muestras malas seguidas).
+
+## Barra inferior
+- Sin gráfica; descarga y subida separadas, actualizadas cada 3 s.
+- Se resalta en color cuando el tráfico es alto (Configuración > Apariencia, 1024 KB/s por defecto).
+
 # NetMonitor 6.4
 
 ## Ventana principal
