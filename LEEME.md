@@ -1,3 +1,10 @@
+# NetMonitor 6.8
+
+- Desconectar se respeta: no hay reconexión automática hasta pulsar Conectar (también tras reiniciar).
+- Menús agrupados (Equipos, Visualización, Ajustes; en cada equipo, Herramientas y Opciones).
+- Acerca de: se retiran el código QR y el teléfono.
+- publicar.bat: sube el código y el instalador a GitHub con su propia sesión (requiere git y GitHub CLI).
+
 # NetMonitor 6.7
 
 - Actualización desde la aplicación (menú, Acerca de y Configuración). Descarga el instalador de la última
@@ -38,7 +45,7 @@
 
 ## Configuración y Acerca de
 - Configuración rediseñada como el instalador: barra lateral, tarjetas y ventana sin bordes.
-- Acerca de: avatar, correo, código QR de WhatsApp (sin mostrar el número) y GitHub fijo.
+- Acerca de: avatar, correo, GitHub fijo.
 
 ## Correcciones
 - La opción «Doble clic abre» de cada equipo no se guardaba al cerrar el programa.
@@ -129,7 +136,7 @@ Compile con compilar.bat (ver arriba) y pruebe: editar equipo, cambiar foto (PNG
 
 # NetMonitor 5.1
 Propietario y desarrollador: Daniel Alejandro Castillo Vázquez
-d4nielv4zquez.pc@gmail.com · +53 5386 2949
+d4nielv4zquez.pc@gmail.com
 
 ## Novedades de la 5.1
 - Instalador (NetMonitor_Instalador_5.1.exe): carpeta, "¿Vive en Cuba?", modo, skin, transparencia, accesos directos,

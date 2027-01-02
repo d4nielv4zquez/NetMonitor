@@ -60,7 +60,6 @@
     <EmbeddedResource Include="Logos/visualstudio.png" LogicalName="NetMonitor.logo.visualstudio.png" />
     <EmbeddedResource Include="Logos/github.png" LogicalName="NetMonitor.logo.github.png" />
     <EmbeddedResource Include="Logos/avatar.png" LogicalName="NetMonitor.logo.avatar.png" />
-    <EmbeddedResource Include="Logos/whatsapp_qr.png" LogicalName="NetMonitor.logo.whatsapp_qr.png" />
     <Compile Include="NetMonitor\App\GlassWindow.cs" />
     <Compile Include="NetMonitor\App\Frost.cs" />
     <Compile Include="NetMonitor\Net\InternetMonitor.cs" />
